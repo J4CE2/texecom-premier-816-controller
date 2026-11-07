@@ -1,3 +1,7 @@
+# Configuration (contains credentials)
+config.ini
+
+# Python bytecode and cache
 __pycache__/
 *.pyc
 *.pyo

@@ -22,6 +22,8 @@ def load_config(config_path: str = "config.ini") -> configparser.ConfigParser:
             config_path = alt_path
         else:
             print(f"[!] Error: Configuration file '{config_path}' not found.")
+            print("    Please create it by copying the sample:")
+            print("    cp config.ini.SAMPLE config.ini")
             sys.exit(1)
 
     config = configparser.ConfigParser()

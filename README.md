@@ -21,7 +21,13 @@ A lightweight, standalone Python client for connecting to a **Texecom Premier 81
 
 ## Configuration
 
-Edit `config.ini`:
+Copy the sample configuration file to `config.ini`:
+
+```bash
+cp config.ini.SAMPLE config.ini
+```
+
+Then edit `config.ini` with your panel's details:
 
 ```ini
 [panel]
