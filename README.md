@@ -2,6 +2,16 @@
 
 A lightweight, standalone Python client for connecting to a **Texecom Premier 816** alarm panel over TCP (via ComIP or SmartCom), authenticating with the UDL password, checking connection status, and arming, disarming, or part-arming areas.
 
+## Tested Panels
+
+This client has only been tested on the following panel:
+
+**Premier International 816**
+
+Panel Software:
+* 14.x
+* 16.x
+
 ## Features
 
 - **Connect & Authenticate**: Connects to the panel over TCP socket and authenticates with the panel's UDL password using Texecom's native framing (`\W<password>/`).
